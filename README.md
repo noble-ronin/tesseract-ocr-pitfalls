@@ -5,7 +5,7 @@ text, yes. On a bank statement, it returned confidence 83 and silently dropped t
 point in 3 of about 25 amounts. This repo lists what was measured and the checks that catch it.
 
 Companion piece:
-[dev.to/ronin13 — Tesseract Read a Bank Statement and Silently Dropped the Decimal Point in 3 Amounts](https://dev.to/ronin13/tesseract-read-a-bank-statement-and-silently-dropped-the-decimal-point-in-3-amounts).
+[dev.to/ronin13 — Tesseract Read a Bank Statement and Silently Dropped the Decimal Point in 3 Amounts](https://dev.to/ronin13/tesseract-read-a-bank-statement-and-silently-dropped-the-decimal-point-in-3-amounts-3n2k).
 
 ## Run it locally
 
